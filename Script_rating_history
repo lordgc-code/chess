@@ -1,0 +1,5 @@
+import lichess
+
+myclient = lichess.Client()
+history = myclient.get_rating_history("lordgcc")
+

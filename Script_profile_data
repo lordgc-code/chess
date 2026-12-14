@@ -1,0 +1,5 @@
+import lichess
+
+myclient = lichess.Client()
+user = myclient.get_data("lordgcc")
+print(user)
